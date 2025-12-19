@@ -1,0 +1,22 @@
+{
+  "current_situation": {
+    "vehicles_analyzed": 5000,
+    "vehicles_at_critical_risk": 0,
+    "unplanned_failures_detected": 200,
+    "estimated_warranty_cost_if_reactive": "\u20b91,000,000"
+  },
+  "with_predictive_system": {
+    "failures_prevented_early": "4.0%",
+    "proactive_appointments_possible": 200,
+    "estimated_savings": "\u20b91,000,000",
+    "cost_per_vehicle_monitoring": "\u20b9500/year",
+    "roi_within_months": "3-6 months"
+  },
+  "data_quality": {
+    "sample_period_days": 90,
+    "total_records": 10800000,
+    "vehicles_monitored": 5000,
+    "data_completeness": "100%",
+    "failure_distribution_realistic": true
+  }
+}

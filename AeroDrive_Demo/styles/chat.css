@@ -1,0 +1,74 @@
+.agent-header {
+    padding: 20px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255,255,255,0.02);
+}
+
+.agent-icon {
+    width: 32px; height: 32px;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    border-radius: 8px;
+    display: grid; place-items: center;
+    font-size: 14px;
+}
+
+.chat-feed {
+    height: calc(100% - 140px);
+    overflow-y: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Messages */
+.msg {
+    max-width: 85%;
+    padding: 16px 20px;
+    border-radius: 16px;
+    font-size: 14px;
+    line-height: 1.6;
+    animation: fadeIn 0.3s ease;
+}
+
+.msg.ai {
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-top-left-radius: 4px;
+    color: #e2e8f0;
+}
+
+.msg.user {
+    background: var(--primary);
+    align-self: flex-end;
+    border-top-right-radius: 4px;
+}
+
+/* Agentic Widgets inside Chat */
+.widget-card {
+    background: #0f1218;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 10px;
+    border-left: 3px solid #f59e0b; /* Warning color */
+}
+
+.chat-input-container {
+    position: absolute; bottom: 0; left: 0; width: 100%;
+    padding: 20px;
+    background: var(--bg-panel);
+    border-top: 1px solid var(--border);
+}
+
+.chat-input {
+    width: 100%;
+    background: #0b0e14;
+    border: 1px solid var(--border);
+    padding: 14px 20px;
+    border-radius: 12px;
+    color: white;
+    font-family: var(--font-body);
+}

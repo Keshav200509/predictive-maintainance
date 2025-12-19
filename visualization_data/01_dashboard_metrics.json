@@ -1,0 +1,32 @@
+{
+  "fleet_overview": {
+    "total_vehicles": 5000,
+    "vehicles_monitored_90days": 5000,
+    "critical_status": 0,
+    "warning_status": 0,
+    "healthy_status": 5000,
+    "total_failures_detected": 200
+  },
+  "failure_breakdown": {
+    "brake_pad_wear": 54,
+    "oil_pressure_drop": 43,
+    "battery_voltage_drop": 103
+  },
+  "supplier_analysis": {
+    "Supplier_A": 110,
+    "Supplier_X": 54,
+    "Supplier_B": 36
+  },
+  "batch_analysis": {
+    "Q3-2024": 39,
+    "Q2-2024": 67,
+    "Q1-2025": 48,
+    "Q4-2024": 46
+  },
+  "data_coverage": {
+    "days_simulated": 90,
+    "total_records": 10800000,
+    "readings_per_vehicle": 2160,
+    "note": "90-day representative sample (projected insights to full year)"
+  }
+}

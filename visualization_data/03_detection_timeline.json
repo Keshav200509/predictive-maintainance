@@ -1,0 +1,56 @@
+[
+  {
+    "day": 0,
+    "critical_count": 0,
+    "warning_count": 0,
+    "detected_issues": 0
+  },
+  {
+    "day": 10,
+    "critical_count": 0,
+    "warning_count": 0,
+    "detected_issues": 0
+  },
+  {
+    "day": 20,
+    "critical_count": 0,
+    "warning_count": 0,
+    "detected_issues": 0
+  },
+  {
+    "day": 30,
+    "critical_count": 0,
+    "warning_count": 0,
+    "detected_issues": 0
+  },
+  {
+    "day": 40,
+    "critical_count": 0,
+    "warning_count": 0,
+    "detected_issues": 0
+  },
+  {
+    "day": 50,
+    "critical_count": 0,
+    "warning_count": 0,
+    "detected_issues": 0
+  },
+  {
+    "day": 60,
+    "critical_count": 0,
+    "warning_count": 0,
+    "detected_issues": 0
+  },
+  {
+    "day": 70,
+    "critical_count": 0,
+    "warning_count": 0,
+    "detected_issues": 0
+  },
+  {
+    "day": 80,
+    "critical_count": 0,
+    "warning_count": 0,
+    "detected_issues": 0
+  }
+]

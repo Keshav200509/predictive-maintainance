@@ -1,0 +1,354 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AeroDrive Command Center</title>
+    <link rel="stylesheet" href="styles/app.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div id="toast" class="toast-container">
+    <i class="fa-solid fa-triangle-exclamation toast-icon"></i>
+    <div>
+        <div style="font-weight: 700;">Critical Alert</div>
+        <div style="font-size: 13px; color: #cbd5e1;">Battery Voltage Critical (11.2V)</div>
+    </div>
+    </div>
+
+<div class="app-container">
+    SIDEBAR NAVIGATION
+    <aside class="sidebar">
+        <div class="logo">
+            <i class="fa-solid fa-layer-group"></i>
+            <span>AeroDrive</span>
+        </div>
+
+        <nav class="nav-tabs">
+            <div class="tab-item active" data-tab="chat" onclick="switchTab('chat')">
+                <i class="fa-solid fa-comment-dots"></i>
+                <span>AI Assistant</span>
+            </div>
+            <div class="tab-item" data-tab="sensors" onclick="switchTab('sensors')">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Sensor Analysis</span>
+            </div>
+            <div class="tab-item" data-tab="profile" onclick="switchTab('profile')">
+                <i class="fa-solid fa-user-circle"></i>
+                <span>Vehicle Profile</span>
+            </div>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="vehicle-badge">VH_001847</div>
+            <div class="health-indicator">
+                <span class="pulse warning"></span>
+                Health: 82%
+            </div>
+        </div>
+    </aside>
+
+    MAIN CONTENT AREA -->
+    <!-- <main class="content-area">
+        TAB 1: AI CHAT ASSISTANT
+        <section id="tab-chat" class="tab-content active">
+            <div class="tab-header">
+                <h1>AI Diagnostic Assistant</h1>
+                <span class="status-badge online">● System Active</span>
+            </div>
+
+            <div class="chat-container">
+                <div class="chat-feed" id="chat-feed">
+                    <!-- Messages injected here -->
+                <!-- </div>
+                <div class="chat-input-area">
+                    <input type="text" id="chat-input" placeholder="Ask about vehicle diagnostics...">
+                    <button class="send-btn" onclick="sendMessage()">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- TAB 2: SENSOR ANALYSIS -->
+        <!-- <section id="tab-sensors" class="tab-content">
+            <div class="tab-header">
+                <h1>Real-Time Sensor Telemetry</h1>
+                <select class="vehicle-selector" id="vehicle-select" onchange="loadVehicleData()">
+                    <option value="VH_001847">VH_001847 (Current)</option>
+                    <option value="VH_002531">VH_002531</option>
+                    <option value="VH_003912">VH_003912</option>
+                </select>
+            </div>
+
+            <div class="sensor-grid">
+                <div class="sensor-card">
+                    <div class="sensor-header">
+                        <i class="fa-solid fa-bolt"></i>
+                        <!-- <span>Battery Voltage</span> -->
+                    <!-- </div>
+                    <div class="sensor-value danger">11.2 V</div>
+                    <div class="chart-mini">
+                        <canvas id="chart-voltage"></canvas>
+                    </div>
+                </div>
+
+                <div class="sensor-card"> -->
+                    <!-- <div class="sensor-header">
+                        <i class="fa-solid fa-temperature-high"></i>
+                        <span>Brake Temperature</span>
+                    </div>
+                    <div class="sensor-value">98°C</div>
+                    <div class="chart-mini">
+                        <canvas id="chart-brake-temp"></canvas>
+                    </div>
+                </div>
+
+                <div class="sensor-card">
+                    <div class="sensor-header">
+                        <i class="fa-solid fa-oil-can"></i>
+                        <span>Oil Pressure</span>
+                    </div> -->
+                    <!-- <div class="sensor-value">38 PSI</div>
+                    <div class="chart-mini">
+                        <canvas id="chart-oil"></canvas>
+                    </div>
+                </div> -->
+
+                <!-- <div class="sensor-card">
+                    <div class="sensor-header">
+                        <i class="fa-solid fa-gauge"></i>
+                        <span>Engine RPM</span>
+                    </div>
+                    <div class="sensor-value">1,540</div>
+                    <div class="chart-mini">
+                        <canvas id="chart-rpm"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ML Prediction Panel -->
+            <!-- <div class="prediction-panel">
+                <div class="panel-header"> -->
+                    <!-- <i class="fa-solid fa-brain"></i>
+                    <span>ML Model Prediction (Random Forest)</span>
+                </div>
+                <div class="prediction-result">
+                    <div class="pred-item">
+                        <span>Failure Type:</span>
+                        <strong class="danger">BATTERY_ISSUE</strong>
+                    </div>
+                    <div class="pred-item">
+                        <span>Confidence:</span>
+                        <strong>65%</strong>
+                    </div>
+                    <div class="pred-item">
+                        <span>Time to Failure:</span>
+                        <strong>3-7 Days</strong>
+                    </div>
+                </div>
+            </div>
+        </section> --> 
+
+     
+        <!-- <section id="tab-profile" class="tab-content">
+            <div class="profile-card">
+              <div class="car-container">
+    
+              <div class="hotspot" style="top: 40%; left: 25%;" title="Battery Issue"></div>
+                <img src="https://www.pngmart.com/files/22/Tesla-Model-S-PNG-Image.png" alt="Car">
+              </div> 
+
+            </div>
+            <div class="tab-header">
+                <h1>Vehicle Profile & Service History</h1>
+            </div>
+
+            <div class="profile-layout">
+                <div class="profile-card">
+                    <div class="car-image">
+                        <img src="https://www.pngmart.com/files/22/Tesla-Model-S-PNG-Image.png" alt="Car">
+                    </div>
+                    <div class="profile-details">
+                        <div class="detail-row">
+                            <span class="label">Vehicle ID:</span>
+                            <span class="value">VH_001847</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Model:</span>
+                            <span class="value">Honda Civic 2023</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Registration:</span>
+                            <span class="value">DL-3C-AX-9847</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Owner:</span>
+                            <span class="value">Alex Davidson</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="label">Total Mileage:</span>
+                            <span class="value">45,230 km</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-history">
+                    <h3>Service History</h3>
+                    <div class="history-item">
+                        <div class="date">Dec 1, 2025</div>
+                        <div class="service-type">Routine Checkup</div>
+                        <div class="status completed">Completed</div>
+                    </div>
+                    <div class="history-item">
+                        <div class="date">Sep 15, 2025</div>
+                        <div class="service-type">Brake Pad Replacement</div>
+                        <div class="status completed">Completed</div>
+                    </div>
+                    <div class="history-item">
+                        <div class="date">Jun 10, 2025</div>
+                        <div class="service-type">Oil Change</div>
+                        <div class="status completed">Completed</div>
+                    </div>
+                    <div class="history-item">
+                        <div class="date">Dec 18, 2025</div>
+                        <div class="service-type">Battery Inspection (Scheduled)</div>
+                        <div class="status pending">Pending</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script src="js/app.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/sensors.js"></script>
+<script src="js/profile.js"></script>
+</body>
+</html>  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroDrive | Diagnostics</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="styles/app.css">
+</head>
+<body>
+
+<div class="app-layout">
+    
+    <!-- SIDEBAR -->
+    <nav class="sidebar">
+        <div class="brand"><i class="fa-solid fa-bolt"></i> AERO<span>DRIVE</span></div>
+        <div class="nav-menu">
+            <button class="nav-btn active" onclick="switchTab('home')"><i class="fa-solid fa-house-signal"></i> Home</button>
+            <button class="nav-btn" onclick="switchTab('telemetry')"><i class="fa-solid fa-chart-line"></i> Telemetry</button>
+            <button class="nav-btn" onclick="switchTab('profile')"><i class="fa-solid fa-id-card"></i> Profile</button>
+        </div>
+        <div class="status-box"><span class="status-dot"></span> VH_000015 ONLINE</div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        
+        <!-- TAB 1: HOME (FIXED IMAGE) -->
+        <section id="tab-home" class="view-panel active">
+            <div class="scanner-wrapper">
+                <div class="scanner-header">
+                    <h2>Diagnostics Control</h2>
+                    <p id="scan-status">System Standby. Click 'Start Scan'.</p>
+                </div>
+
+                <div class="car-stage">
+                    <!-- 
+                        CRITICAL FIX: 
+                        1. Tries to load your local file 'front-left-side-47.jpg'
+                        2. If that fails, it INSTANTLY loads the fallback URL.
+                        3. The 'width' and 'height' style ensures it takes up space even before loading.
+                    -->
+                    <img src="front-left-side-47.jpg" 
+                         alt="Vehicle Image" 
+                         class="vehicle-img" 
+                         id="main-car-img"
+                         style="min-height: 400px; min-width: 600px; object-fit: contain;"
+                         onerror="this.onerror=null; this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Tesla_Model_S_Indesign.svg/2560px-Tesla_Model_S_Indesign.svg.png'">
+                    
+                    <div class="scan-overlay" id="scanner"></div>
+
+                    <!-- HOTSPOT (Hidden initially) -->
+                    <div class="node danger" id="node-brake" style="top: 62%; left: 24%;">
+                        <div class="node-target-line"></div>
+                        <div class="node-ring"></div>
+                        <div class="node-label">
+                            <strong>Front-Left Brake</strong>
+                            <span>162°C (CRITICAL)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="scan-btn" onclick="startScan()">
+                    <i class="fa-solid fa-radar"></i> START DIAGNOSTIC SCAN
+                </button>
+            </div>
+        </section>
+
+        <!-- TAB 2: TELEMETRY -->
+        <section id="tab-telemetry" class="view-panel">
+            <div class="panel-header">
+                <h1>Sensor Telemetry</h1>
+                <span class="live-tag">LIVE FEED</span>
+            </div>
+            <div class="charts-grid">
+                <div class="chart-card"><h3>Brake Temp</h3><div class="chart-box"><canvas id="brakeChart"></canvas></div></div>
+                <div class="chart-card"><h3>Battery Voltage</h3><div class="chart-box"><canvas id="voltageChart"></canvas></div></div>
+                <div class="chart-card wide"><h3>Motor RPM</h3><div class="chart-box"><canvas id="rpmChart"></canvas></div></div>
+            </div>
+        </section>
+
+        <!-- TAB 3: PROFILE -->
+        <section id="tab-profile" class="view-panel">
+            <div class="profile-layout">
+                <div class="profile-card detailed">
+                    <div class="profile-header">
+                        <!-- Same Fallback Logic for Profile Image -->
+                        <img src="front-left-side-47.jpg" 
+                             onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Tesla_Model_S_Indesign.svg/2560px-Tesla_Model_S_Indesign.svg.png'">
+                        <div class="plate-number">MH 12 AB 9000</div>
+                    </div>
+                    <div class="profile-details">
+                        <h2>Tesla Model S Plaid</h2>
+                        <div class="info-grid">
+                            <div class="info-item"><label>Owner</label><strong>Keshav Yadav</strong></div>
+                            <div class="info-item"><label>Reg. Date</label><strong>12 Aug 2023</strong></div>
+                            <div class="info-item"><label>Mileage</label><strong>12,450 km</strong></div>
+                            <div class="info-item"><label>Last Service</label><strong>10 Oct 2024</strong></div>
+                            <div class="info-item"><label>Status</label><strong style="color: #ef4444">SERVICE DUE</strong></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- NOTIFICATION -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- AI CHAT BUTTON -->
+    <div class="ai-launcher" onclick="startDemoChat()">
+        <i class="fa-solid fa-robot"></i>
+    </div>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
